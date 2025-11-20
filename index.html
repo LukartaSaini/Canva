@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+
+    <title>Creative Landing</title>
+</head>
+
+<body class="bg-gray-100">
+
+    <div class="md:hidden flex justify-between items-center px-4 py-3 bg-white shadow">
+
+        <button id="menuBtn" class="text-3xl">☰</button>
+
+        <img src="https://static.canva.com/web/images/8439b51bb7a19f6e65ce1064bc37c197.svg" class="w-24" />
+    </div>
+
+
+    <div class="flex">
+
+        
+
+        <aside id="sidebar" class="w-64 h-screen bg-[#f4efff] p-6 border-r border-purple-200 flex flex-col
+              fixed top-0 left-0 z-50 transform -translate-x-full md:translate-x-0
+              transition-transform duration-300">
+
+            <div class="flex-1 overflow-y-auto">
+
+                <div class="flex items-center gap-4 p-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor">
+                        <path d="M4 6h16v1.5H4V6zm0 6h16v1.5H4V12zm0 6h16v1.5H4V18z" />
+                    </svg> <img src="https://static.canva.com/web/images/8439b51bb7a19f6e65ce1064bc37c197.svg"
+                        class="w-24" />
+                </div>
+
+                <!-- Menu -->
+                <nav class="flex flex-col gap-5 text-gray-700 font-medium">
+                    <div class="flex items-center gap-3 hover:bg-purple-200 rounded-lg p-2 cursor-pointer transition">
+                        <span class="text-xl">🏠</span> <span>Home</span>
+                    </div>
+                    <div class="flex items-center gap-3 hover:bg-purple-200 rounded-lg p-2 cursor-pointer transition">
+                        <span class="text-xl">📁</span> <span>Projects</span>
+                    </div>
+                    <div class="flex items-center gap-3 hover:bg-purple-200 rounded-lg p-2 cursor-pointer transition">
+                        <span class="text-xl">📚</span> <span>Templates</span>
+                    </div>
+                    <div class="flex items-center gap-3 hover:bg-purple-200 rounded-lg p-2 cursor-pointer transition">
+                        <span class="text-xl">🎨</span> <span>Brand</span>
+                    </div>
+                    <div class="flex items-center gap-3 hover:bg-purple-200 rounded-lg p-2 cursor-pointer transition">
+                        <span class="text-xl">✨</span> <span>AI Tools</span>
+                    </div>
+                    <div class="flex items-center gap-3 hover:bg-purple-200 rounded-lg p-2 cursor-pointer transition">
+                        <span class="text-xl">⋯</span> <span>More</span>
+                    </div>
+                </nav>
+
+                <hr class="my-6 border-purple-300" />
+
+                <h2 class="text-sm text-gray-600 mb-3">Recent designs</h2>
+
+                <div class="flex flex-col gap-3">
+                    <div class="flex items-center gap-3 hover:bg-purple-200 p-2 rounded-lg cursor-pointer transition">
+                        <img src="https://picsum.photos/50?1" class="w-10 h-10 rounded-md" />
+                        <span class="text-sm">Untitled Design 1</span>
+                    </div>
+                    <div class="flex items-center gap-3 hover:bg-purple-200 p-2 rounded-lg cursor-pointer transition">
+                        <img src="https://picsum.photos/50?2" class="w-10 h-10 rounded-md" />
+                        <span class="text-sm">Travel Poster</span>
+                    </div>
+                    <div class="flex items-center gap-3 hover:bg-purple-200 p-2 rounded-lg cursor-pointer transition">
+                        <img src="https://picsum.photos/50?3" class="w-10 h-10 rounded-md" />
+                        <span class="text-sm">Add a subheading</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="flex flex-col gap-2 mt-4 border-t border-purple-300 pt-4">
+                <div class="flex items-center gap-3 hover:bg-purple-200 rounded-lg p-2 cursor-pointer transition">
+                    <span class="text-xl">🗑️</span>
+                    <span class="text-sm">Trash</span>
+                </div>
+
+                <div class="flex items-center gap-3 hover:bg-purple-200 rounded-lg p-2 cursor-pointer transition">
+                    <img src="https://static.canva.com/web/images/8439b51bb7a19f6e65ce1064bc37c197.svg"
+                        class="w-10 h-10 rounded-full" />
+                    <div>
+                        <p class="text-sm font-semibold">Canva</p>
+                        <p class="text-xs text-gray-500">My Account</p>
+                    </div>
+                </div>
+            </div>
+
+        </aside>
+
+        <!-- ========= MAIN CONTENT ========= -->
+        <main class="flex-1 p-4 md:p-10 ml-0 md:ml-64 overflow-auto mt-14 md:mt-0"">
+
+        
+            <div class="rounded-3xl p-6 md:p-14 bg-gradient-to-br from-purple-100 via-pink-100 to-blue-100
+                shadow-lg relative overflow-hidden text-center">
+
+                <div class="absolute top-6 left-10 w-10 h-10 bg-purple-300 opacity-40 rounded-full blur-lg"></div>
+                <div class="absolute top-20 right-20 w-14 h-14 bg-pink-300 opacity-40 rounded-full blur-md"></div>
+                <div class="absolute bottom-10 left-28 w-16 h-16 bg-blue-300 opacity-40 rounded-full blur-lg"></div>
+
+                <h1 class="text-3xl md:text-5xl font-bold text-purple-700 mb-4">
+                    Discover our latest launches
+                </h1>
+
+                <p class="text-md md:text-lg text-gray-600 max-w-2xl mx-auto">
+                    Explore new designs, reimagined templates, and the latest creative tools added for you.
+                </p>
+
+                <!-- Search Bar -->
+                <div class="mt-6 flex justify-center">
+                    <div class="w-full md:w-[70%] bg-white rounded-full shadow-xl
+                    flex items-center px-5 py-3 gap-3">
+                        🔍
+                        <input type="text" placeholder="Search designs, folders and uploads"
+                            class="w-full outline-none text-gray-600 text-sm md:text-base" />
+                        ⚙️
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- CATEGORY ICONS -->
+            <div class="mt-10 flex gap-8 flex-wrap justify-center">
+
+                <div class="flex flex-col items-center hover:scale-110 transition cursor-pointer">
+                    <div class="bg-orange-100 p-3 md:p-4 rounded-full shadow text-3xl">🎤</div>
+                    <span class="text-sm mt-2">Presentation</span>
+                </div>
+
+                <div class="flex flex-col items-center hover:scale-110 transition cursor-pointer">
+                    <div class="bg-pink-100 p-3 md:p-4 rounded-full shadow text-3xl">❤️</div>
+                    <span class="text-sm mt-2">Social Media</span>
+                </div>
+
+                <div class="flex flex-col items-center hover:scale-110 transition cursor-pointer">
+                    <div class="bg-purple-100 p-3 md:p-4 rounded-full shadow text-3xl">🎥</div>
+                    <span class="text-sm mt-2">Video</span>
+                </div>
+
+                <div class="flex flex-col items-center hover:scale-110 transition cursor-pointer">
+                    <div class="bg-blue-100 p-3 md:p-4 rounded-full shadow text-3xl">🖨️</div>
+                    <span class="text-sm mt-2">Printables</span>
+                </div>
+
+                <div class="flex flex-col items-center hover:scale-110 transition cursor-pointer">
+                    <div class="bg-green-100 p-3 md:p-4 rounded-full shadow text-3xl">📄</div>
+                    <span class="text-sm mt-2">Documents</span>
+                </div>
+
+                <div class="flex flex-col items-center hover:scale-110 transition duration-300 cursor-pointer">
+                    <div class="bg-white p-3 rounded-full shadow hover:shadow-lg">
+                        <img src="https://static.canva.com/web/images/bc6cc38e981c858df62176761a6d42ff.png"
+                            class="w-12 h-12" />
+                    </div>
+                    <span class="text-sm mt-2">Whiteboard</span>
+                </div>
+
+                <div class="flex flex-col items-center hover:scale-110 transition duration-300 cursor-pointer">
+                    <div class="bg-white p-3 rounded-full shadow hover:shadow-lg">
+                        <img src="https://content-management-files.canva.com/3c60730f-be7e-4339-98c6-9e8d82b17ba6/tool-photo-editor.png"
+                            class="w-12 h-12" />
+                    </div>
+                    <span class="text-sm mt-2">Photo Editor</span>
+                </div>
+
+            </div>
+
+            <h2 class="mt-12 text-xl md:text-2xl font-semibold text-gray-700">See what’s new</h2>
+
+            <div class="mt-6 w-full overflow-x-auto scrollbar-hide">
+                <div class="flex gap-6 pb-4">
+
+                    <div class="min-w-[250px] md:min-w-[300px] rounded-xl p-5 text-white shadow-lg hover:scale-105 transition"
+                        style="background: linear-gradient(64.53deg, rgb(162,229,255) 13.71%, rgb(0,169,235) 85%);">
+                        <h3 class="text-lg font-semibold">Design for the child in everyone ➜</h3>
+                        <img src="https://content-management-files.canva.com/8cad9e74-51e9-45fd-a510-d1985bebcc1c/ChildrensDay.png"
+                            class="mt-4 rounded-lg w-full h-40 object-contain" />
+                    </div>
+
+                    <div class="min-w-[250px] md:min-w-[300px] rounded-xl p-5 text-white shadow-lg hover:scale-105 transition"
+                        style="background: linear-gradient(63.73deg, rgb(255,208,189) 10.85%, rgb(240,92,34) 90.67%);">
+                        <h3 class="text-lg font-semibold">Thanksgiving vibes ➜</h3>
+                        <img src="https://content-management-files.canva.com/9243ed4e-5b6b-4d22-84c5-cf83da8890c0/Thanksgiving.png"
+                            class="mt-4 rounded-lg w-full h-40 object-contain" />
+                    </div>
+
+                    <div class="min-w-[250px] md:min-w-[300px] rounded-xl p-5 text-white shadow-lg hover:scale-105 transition"
+                        style="background: linear-gradient(79.75deg, rgb(215,171,255) 5.85%, rgb(153,43,255) 91.6%);">
+                        <h3 class="text-lg font-semibold">Bold Black Friday ➜</h3>
+                        <img src="https://content-management-files.canva.com/b7f45bfe-0866-4881-a4bb-afd10a9573c2/BlackFriday.png"
+                            class="mt-4 rounded-lg w-full h-40 object-contain" />
+                    </div>
+
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+
+
+
+    <script>
+        const menuBtn = document.getElementById("menuBtn");
+        const closeMenu = document.getElementById("closeMenu");
+        const sidebar = document.getElementById("sidebar");
+
+        menuBtn.addEventListener("click", () => {
+            sidebar.classList.remove("-translate-x-full");
+        });
+
+        closeMenu.addEventListener("click", () => {
+            sidebar.classList.add("-translate-x-full");
+        });
+    </script>
+
+</body>
+
+</html>
